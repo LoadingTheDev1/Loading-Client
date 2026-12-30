@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "advancedcrosshair",
+	"version": "${version}",
+	"name": "Advanced Crosshair",
+	"description": "Sends fight info to the Loading Client app on this PC. Draws and clicks nothing.",
+	"authors": [
+		"Tuna"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/modid/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"advancedcrosshair.AdvancedCrosshairClient"
+		]
+	},
+    "mixins": [
+        {
+            "config": "advancedcrosshair.client.mixins.json",
+            "environment": "client"
+        }
+    ],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": ">=26.1.2 <26.5-",
+		"java": ">=25"
+	}
+}

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "advancedcrosshair.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ClientPacketListenerMixin",
+    "ContainerScreenAccessor",
+    "LocalPlayerAccessor",
+    "MinecraftMixin",
+    "MultiPlayerGameModeMixin",
+    "PlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
