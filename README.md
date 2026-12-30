@@ -3,8 +3,8 @@ Loading Client
 A Minecraft Java PvP helper for people with disabilities.
 It's made of two parts:
 
--The mod (Fabric) only reads the fight: attack charge, who is in your crosshair, whether you are falling, and so on. It sends that to the app on the same PC.
--The app (Python) decides when to act and does the mouse and key presses.
+- The mod (Fabric) only reads the fight: attack charge, who is in your crosshair, whether you are falling, and so on. It sends that to the app on the same PC.
+- The app (Python) decides when to act and does the mouse and key presses.
 
 ![The app's Combat page with the Triggerbot settings](docs/app.png)
 
