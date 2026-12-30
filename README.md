@@ -29,7 +29,7 @@ Install
 
 You need Windows, Minecraft Java 26.1.2 to 26.4.1, and Fabric Loader 0.19 or newer.
 
-1. put `advancedcrosshair-1.16.0.jar` into your mods folder.
+1. put `advancedcrosshair-1.16.0.jar` into your mods folder (also works with lunar).
 2. Start Minecraft, then start the app.
 
 
